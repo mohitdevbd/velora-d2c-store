@@ -1,5 +1,7 @@
 # VELORA Botanicals — Branded Niche Shopify & D2C E-Commerce Storefront
 
+[**Visit live website ↗**](https://velora-d2c-store.vercel.app)
+
 High-converting, speed-optimized D2C skincare & supplements storefront built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS**.
 
 ## Key Features
